@@ -37,4 +37,4 @@ We may update these Terms of Service from time to time. Updated terms will be po
 
 ## 8. Contact
 
-For questions regarding these Terms of Service, please contact `YOUR_CONTACT_EMAIL`.
+For questions regarding these Terms of Service, please contact `feltrin@gmail.com`.

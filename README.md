@@ -10,43 +10,36 @@ Homepage, Privacy Policy, Terms of Service, and Google OAuth App Verification ch
 - `docs/styles.css` — Styling for the static GitHub Pages site.
 - `.github/workflows/pages.yml` — GitHub Actions workflow to publish `docs/` to GitHub Pages.
 
-## 1. Replace Placeholders Before Publishing
+## 1. Site Configuration & Search Console Token
 
-Search and replace these two placeholders across the repo (`docs/`, `PRIVACY.md`, `TERMS.md`, `LICENSE`):
+The site is configured for GitHub user `feltra` and contact email `feltrin@gmail.com`.
 
-| Placeholder | Replace with |
-| --- | --- |
-| `YOUR_GITHUB_USERNAME` | Your GitHub username (lowercase) |
-| `YOUR_CONTACT_EMAIL` | Your developer support/privacy contact email |
-
-Also add your Google Search Console verification token when you reach Step 3:
-
-- `YOUR_GOOGLE_SITE_VERIFICATION_TOKEN` in `docs/index.html` (uncomment the `<meta name="google-site-verification" ... />` tag)
+When you reach Step 3, replace `YOUR_GOOGLE_SITE_VERIFICATION_TOKEN` in `docs/index.html` and uncomment the `<meta name="google-site-verification" ... />` tag.
 
 ## 2. Publish to GitHub Pages
 
 1. Create a public GitHub repository named `MyOwnCalendar` under your account.
 2. Push this repository:
    ```bash
-   git remote add origin git@github.com:YOUR_GITHUB_USERNAME/MyOwnCalendar.git
+   git remote add origin git@github.com:feltra/MyOwnCalendar.git
    git push -u origin main
    ```
 3. In GitHub → **Settings → Pages**:
    - Under **Build and deployment → Source**, choose **GitHub Actions** (uses `.github/workflows/pages.yml`), **or** choose **Deploy from a branch** (`main` / `/docs`).
 4. Verify your live HTTPS URLs load without login:
-   - Homepage: `https://YOUR_GITHUB_USERNAME.github.io/MyOwnCalendar/`
-   - Privacy Policy: `https://YOUR_GITHUB_USERNAME.github.io/MyOwnCalendar/privacy.html`
-   - Terms of Service: `https://YOUR_GITHUB_USERNAME.github.io/MyOwnCalendar/terms.html`
+   - Homepage: `https://feltra.github.io/MyOwnCalendar/`
+   - Privacy Policy: `https://feltra.github.io/MyOwnCalendar/privacy.html`
+   - Terms of Service: `https://feltra.github.io/MyOwnCalendar/terms.html`
 
 ## 3. Verify Site Ownership in Google Search Console
 
 1. Open [Google Search Console](https://search.google.com/search-console) using the **same Google account** that owns your Google Cloud project.
-2. Add a **URL prefix** property for `https://YOUR_GITHUB_USERNAME.github.io/MyOwnCalendar/` (or your custom domain).
+2. Add a **URL prefix** property for `https://feltra.github.io/MyOwnCalendar/` (or your custom domain).
 3. Choose the **HTML tag** verification method, paste the token into `docs/index.html`, uncomment the `<meta name="google-site-verification" ... />` tag, commit, and push.
 4. Click **Verify** in Google Search Console once GitHub Pages finishes deploying.
 
 > **Important note on `github.io` vs. a custom domain:**
-> Google Cloud's **Authorized domains** check sometimes rejects `github.io` during full OAuth verification because you do not control the root `github.io` domain. If Google Cloud rejects `YOUR_GITHUB_USERNAME.github.io` in **Branding → Authorized domains**, point an inexpensive custom domain at GitHub Pages (add a `docs/CNAME` file + DNS records) and verify that custom domain in Google Search Console instead.
+> Google Cloud's **Authorized domains** check sometimes rejects `github.io` during full OAuth verification because you do not control the root `github.io` domain. If Google Cloud rejects `feltra.github.io` in **Branding → Authorized domains**, point an inexpensive custom domain at GitHub Pages (add a `docs/CNAME` file + DNS records) and verify that custom domain in Google Search Console instead.
 
 ## 4. Configure Google Auth Platform (Google Cloud Console)
 
@@ -54,12 +47,12 @@ In **Google Cloud Console → Google Auth Platform**:
 
 1. **Branding**:
    - **App name:** `MyOwnCalendar`
-   - **User support email:** your email
-   - **App home page:** `https://YOUR_GITHUB_USERNAME.github.io/MyOwnCalendar/`
-   - **Application privacy policy link:** `https://YOUR_GITHUB_USERNAME.github.io/MyOwnCalendar/privacy.html`
-   - **Application terms of service link:** `https://YOUR_GITHUB_USERNAME.github.io/MyOwnCalendar/terms.html`
+   - **User support email:** `feltrin@gmail.com`
+   - **App home page:** `https://feltra.github.io/MyOwnCalendar/`
+   - **Application privacy policy link:** `https://feltra.github.io/MyOwnCalendar/privacy.html`
+   - **Application terms of service link:** `https://feltra.github.io/MyOwnCalendar/terms.html`
    - **Authorized domains:** your verified domain
-   - **Developer contact information:** your email
+   - **Developer contact information:** `feltrin@gmail.com`
 2. **Data Access (Scopes)**:
    - `https://www.googleapis.com/auth/calendar.calendarlist.readonly`
    - `https://www.googleapis.com/auth/calendar.events`

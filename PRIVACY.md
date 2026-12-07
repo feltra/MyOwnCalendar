@@ -54,4 +54,4 @@ This Privacy Policy may be updated from time to time to reflect changes in funct
 
 ## 8. Contact
 
-If you have questions about this Privacy Policy or how MyOwnCalendar handles your data, please contact `YOUR_CONTACT_EMAIL`.
+If you have questions about this Privacy Policy or how MyOwnCalendar handles your data, please contact `feltrin@gmail.com`.
