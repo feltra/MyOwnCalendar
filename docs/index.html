@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyOwnCalendar — Local Desktop Google Calendar Integration</title>
+  <meta name="description" content="MyOwnCalendar is a lightweight local desktop calendar utility that syncs and manages your Google Calendar events directly from your computer.">
+  <!-- Replace the content attribute below with your Google Search Console HTML verification token -->
+  <!-- <meta name="google-site-verification" content="YOUR_GOOGLE_SITE_VERIFICATION_TOKEN" /> -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="index.html">MyOwnCalendar</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <h1>MyOwnCalendar</h1>
+    <p class="subtitle">
+      A lightweight, local-first desktop calendar utility that connects directly to Google Calendar so you can view your daily schedule, join meetings, and manage events from your Linux desktop.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Read &amp; Display Schedule</h3>
+        <p>Lists your available Google Calendars so you can pick which ones appear in your desktop bar and agenda panel.</p>
+      </div>
+      <div class="card">
+        <h3>Create &amp; Edit Events</h3>
+        <p>Lets you create, update, and delete events on your chosen Google Calendars directly from the desktop interface.</p>
+      </div>
+      <div class="card">
+        <h3>Local-Only Architecture</h3>
+        <p>Runs entirely on your computer. All API calls go directly from your machine to Google—there is no backend server or third-party cloud storage.</p>
+      </div>
+    </div>
+
+    <h2>How MyOwnCalendar Uses Google Calendar Data</h2>
+    <p>
+      When you sign in with Google using OAuth 2.0 (with PKCE), MyOwnCalendar requests only the Google Calendar scopes needed for its features:
+    </p>
+    <table>
+      <thead>
+        <tr>
+          <th>Google OAuth Scope</th>
+          <th>Purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>https://www.googleapis.com/auth/calendar.calendarlist.readonly</code></td>
+          <td>Retrieves the list of calendars in your Google account (name, ID, and color) so you can choose which calendars to sync.</td>
+        </tr>
+        <tr>
+          <td><code>https://www.googleapis.com/auth/calendar.events</code></td>
+          <td>Reads upcoming events for display and reminders, and creates, modifies, or deletes events only when you explicitly request those actions.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="card">
+      <h3>Privacy &amp; Legal</h3>
+      <p>
+        MyOwnCalendar adheres to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+        including the Limited Use requirements.
+      </p>
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a> — details on data access, local storage, retention, and deletion.</li>
+        <li><a href="terms.html">Terms of Service</a> — terms governing use of MyOwnCalendar.</li>
+      </ul>
+    </div>
+
+    <h2>Support &amp; Contact</h2>
+    <p>
+      Questions, privacy inquiries, or support requests can be sent to
+      <a href="mailto:YOUR_CONTACT_EMAIL">YOUR_CONTACT_EMAIL</a> or submitted via the
+      <a href="https://github.com/YOUR_GITHUB_USERNAME/MyOwnCalendar" target="_blank" rel="noopener noreferrer">GitHub repository</a>.
+    </p>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>&copy; 2026 MyOwnCalendar</span>
+      <span>
+        <a href="privacy.html">Privacy Policy</a> &middot;
+        <a href="terms.html">Terms of Service</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>
